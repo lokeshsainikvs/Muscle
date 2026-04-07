@@ -1,0 +1,216 @@
+Advance Question 1
+1 -> Initialize a string str1 with "Explorer".
+2 -> Append "2023" to the end of str1.
+3 -> Print str1.
+4 -> Create a new string str2 and set it equal to the first 5 characters of str1.
+5 -> Print str2.
+6 -> Concatenate str2 with itself and store it in str2.
+7 -> Print the updated str2.
+8 -> Replace "2023" in str1 with "Journey".
+9 -> Print the updated str1.
+10 -> Print the length of str1.
+11 -> Convert all characters in str1 to uppercase and print the result.
+12 -> Convert all characters in str1 to lowercase and print the result.
+13 -> Remove the first and last character from str1.
+14 -> Print the modified str1.
+15 -Check if str1 contains the substring "Journey" and print "Yes" if it does, or "No" if it doesn't.
+16 -> Find and print the position of the substring "ney" in str1.
+17 -> Create a string str3 by reversing str1.
+18 -> Print str3.
+19 -> Replace every occurrence of the letter "e" in str3 with "*".
+20 -> Print the final version of str3.
+
+Advance Question 2
+1 -> Initialize a string str1 with "DataScience".
+2 -> Insert the string " of" after "Data" in str1.
+3 -> Print str1.
+4 -> Create a string str2 that consists of the last 7 characters of str1.
+5 -> Print str2.
+6 -> Concatenate str2 with the string " is amazing" and store it in str2.
+7 -> Print the updated str2.
+8 -> Replace "amazing" with "fascinating" in str2.
+9 -> Print the updated str2.
+10 -> Print the length of str2.
+11 -> Convert str2 to uppercase and print the result.
+12 ->Create a string str3 that is a substring of str1, containing characters from position 3 to 8.
+13 -> Print str3.
+14 -> Reverse str3 and print the result.
+15 -> Check if str1 starts with "Data" and print "Yes" if it does, or "No" if it doesn't.
+16 -> Replace all occurrences of the letter "e" in str1 with "&".
+17 -> Print the modified str1.
+18 -> Find and print the position of "Science" in str1.
+19 -> Remove the substring " of" from str1.
+20 -> Print the final version of str1.
+
+Advance  Question 3
+1 -> Initialize a string str1 with "WorldWideWeb".
+2 -> Insert the string "2023_" at the beginning of str1.
+3 -> Print str1.
+4 -> Create a string str2 by taking every third character from str1.
+5 -> Print str2.
+6 -> Concatenate str2 with the string "_Technology" and store it back in str2.
+7 -> Print the updated str2.
+8 -> Replace "World" with "Global" in str1.
+9 -> Print the updated str1.
+10 -> Print the substring of str1 from index 5 to 10.
+11 -> Convert str1 to lowercase and print the result.
+12 -> Check if str1 ends with "Web" and print "Ends with Web" if true, or "Does not end with Web" if false.
+13 -> Find and print the position of "Global" in str1.
+14 -> Delete the characters from index 3 to 8 in str1.
+15 -> Print the modified str1.
+16 -> Reverse the string str2 and print it.
+17 -> Replace all vowels in str2 with the symbol "#".
+18 -> Print the updated str2.
+19 -> Concatenate str1 and str2 and store the result in a new string str3.
+20 -> Print str3.
+
+Advance  Question 4
+1 -> Create a string str1 with the value "Innovate".
+2 -> Append "2023" to the end of str1.
+3 -> Print str1.
+4 -> Create a new string str2 from the last 4 characters of str1.
+5 -> Print str2.
+6 -> Concatenate str2 with the string "Future" and store it in str2.
+7 -> Print the updated str2.
+8 -> Replace "2023" in str1 with "2024".
+9 -> Print the updated str1.
+10 -> Print the first 3 characters of str1.
+11 -> Convert str1 to uppercase and print the result.
+12 -> Create a string str3 from str1 by replacing "Innovate" with "Create".
+13 -> Print str3.
+14 -> Remove the first two characters from str3.
+15 -> Print the modified str3.
+16 -> Reverse str3 and print the result.
+17 -> Replace every occurrence of the letter "a" in str3 with "@".
+18 -> Print the updated str3.
+19 -> Concatenate str1, str2, and str3 into a new string str4 and print str4.
+
+Advance Question 5
+1 -> Initialize a string str4 with "PythonProgramming".
+2 -> Replace "Programming" with "Coding" in str4.
+3 -> Print str4.
+4 -> Create a string str5 consisting of the first 5 characters of str4.
+5 -> Print str5.
+6 -> Concatenate str5 with the string " is fun" and store it in str5.
+7 -> Print the updated str5.
+8 -> Capitalize the first letter of each word in str5 and store it in str5.
+9 -> Print the updated str5.
+10 -> Print the length of str5.
+11 -> Convert str5 to lowercase and print the result.
+12 -> Create a string str6 that is a substring of str4, containing characters from position 6 to 12.
+13 -> Print str6.
+14 -> Reverse str6 and print the result.
+15 -> Check and print whether str4 ends with "Coding".
+16 -> Replace all occurrences of the letter "o" in str4 with "0" and store it in str4.
+17 -> Print the modified str4.
+18 -> Find and print the position of "Python" in str4.
+
+
+Advance Question 6
+1 -> Initialize a string str7 with "LearningPythonIsFun".
+2 -> Convert str7 to uppercase and store the result in str7.
+3 -> Print str7.
+4 -> Slice str7 to obtain the substring "Python" and store it in str8.
+5 -> Print str8.
+6 -> Count the number of times "n" appears in str7 and print the count.
+7 -> Find the index of the first occurrence of "Is" in str7 and print it.
+8 -> Check and print whether str7 is alphanumeric.
+9 -> Replace "Learning" with "Mastering" in str7 and store the result in str7.
+10 -> Print the updated str7.
+11 -> Find the index of the last occurrence of the letter "I" in str7 and print it.
+12 -> Initialize a string str9 with the reversed version of str8.
+13 -> Print str9.
+14 -> Concatenate str8 with str9 and store the result in str10.
+15 -> Print str10.
+16 -> Strip any leading and trailing whitespace from str10 and print the result.
+17 -> Repeat str10 three times and print the resulting string.
+18 -> Check and print whether str10 starts with "Py".
+19 -> Convert str10 to a title case (where each word starts with a capital letter) and print the result.
+
+Advance Question 7
+1 -> Initialize a string str11 with "ExploringPython".
+2 -> Convert str11 to lowercase and store the result in str11.
+3 -> Print str11.
+4 -> Slice str11 to obtain the substring "Python" and store it in str12.
+5 -> Print str12.
+6 -> Replace "Python" with "Scripting" in str11 and store the result in str11.
+7 -> Print the updated str11.
+8 -> Reverse the string str11 and print the result.
+9 -> Concatenate str11 with " is exciting" and store the result in str11.
+10 -> Print str11.
+11 -> Replace the first occurrence of "i" with "I" in str11 and print the result.
+12 -> Count the number of times "e" appears in str11 and print the count.
+13 -> Find the index of the first occurrence of "is" in str11 and print it.
+14 -> Check and print whether str11 is a digit.
+15 -> Convert str11 to uppercase and print the result.
+16 -> Take the substring from position 3 to 8 in str11 and print it.
+17 -> Capitalize the first letter of str11 and print the result.
+18 -> Check and print whether str11 starts with "Exp".
+19 -> Find and print the length of str11.
+20 -> Repeat the string str11 twice and print the resulting string.
+
+Advance Question 8
+1 -> Initialize a string str13 with "ArtificialIntelligence".
+2 -> print str13.
+3 -> Convert str13 to lowercase and store it in str13.
+4 -> Print str13.
+5 -> Replace "Artificial" with "Machine" in str13 and store the result in str13.
+6 -> Print the updated str13.
+7 -> Slice str13 to obtain the substring "Intelligence" and store it in str14.
+8 -> Print str14.
+9 -> Reverse the string str14 and print the result.
+10 -> Concatenate str14 with " is complex" and store the result in str14.
+11 -> Print str14.
+12 -> Find the index of the first occurrence of "Machine" in str13 and print it.
+13 -> Count the number of times "e" appears in str13 and print the count.
+14 -> Capitalize the first letter of each word in str13 and print the result.
+15 -> Trim any leading and trailing whitespaces from str14 and print the result.
+16 -> Find and print the length of str14.
+17 -> Replace all occurrences of "i" with "1" in str13 and print the result.
+18 -> Check and print whether str13 is alphanumeric.
+19 -> Convert str14 to a title case (where each word starts with a capital letter) and print the result.
+20 -> Take the substring from position 4 to 10 in str13 and print it.
+
+Advance Question 9
+1 -> Initialize a string str15 with "DeepLearningAndNeuralNetworks".
+2 -> Print whether str15 contains the substring "Neural".
+3 -> Convert str15 to uppercase and store it in str15.
+4 -> Print str15.
+5 -> Slice str15 to obtain the substring "Learning" and store it in str16.
+6 -> Print str16.
+7 -> Append " is fascinating" to str15 and store the result in str15.
+8 -> Print the updated str15.
+9 -> Find the index of "And" in str15 and print it.
+10 -> Replace "Deep" with "Advanced" in str15 and print the result.
+11 -> Count the number of times "e" appears in str15 and print the count.
+12 -> Reverse the string str16 and print the result.
+13 -> Capitalize every letter in str16 and print the result.
+14 -> Check if str15 is a digit and print "Yes" if it is, or "No" if it's not.
+15 -> Concatenate str16 with " involves algorithms" and print the result.
+16 -> Find and print the length of str15.
+17 -> Replace all occurrences of "a" with "@" in str15 and print the result.
+18 -> Print whether str15 starts with "Advanced".
+19 -> Take the substring from position 5 to 15 in str15 and print it.
+20 -> Trim any leading and trailing whitespaces from str15 and print the result.
+
+Advance Question 10
+1 -> Initialize a string str17 with "MachineLearningEvolution".
+2 -> Check and print whether str17 contains the substring "Machine".
+3 -> Convert str17 to lowercase and store it in str17.
+4 -> Print str17.
+5 -> Slice str17 to obtain the substring "Evolution" and store it in str18.
+6 -> Print str18.
+7 -> Append " is inevitable" to str17 and store the result in str17.
+8 -> Print the updated str17.
+9 -> Find the index of "Learning" in str17 and print it.
+10 -> Replace "Evolution" with "Progress" in str18 and print the result.
+11 -> Count the number of times "i" appears in str17 and print the count.
+12 -> Reverse the string str18 and print the result.
+13 -> Capitalize the first letter of str18 and print the result.
+14 -> Check if str17 is alphanumeric and print "Yes" if it is, or "No" if it's not.
+15 -> Concatenate str18 with " drives technology" and print the result.
+16 -> Find and print the length of str17.
+17 -> Replace all occurrences of "e" with "3" in str17 and print the result.
+18 -> Print whether str17 starts with "Machine".
+19 -> Take the substring from position 7 to 14 in str17 and print it.
+20 -> Trim any leading and trailing whitespaces from str18 and print the result.

@@ -1,0 +1,225 @@
+List Question 1
+1 -> Create a new list list1 with elements [5, 10, 15].
+2 -> Append the number 20 to list1.
+3 -> Create another list list2 with elements [25, 30, 35].
+4 -> Extend list1 with list2.
+5 -> Print list1.
+6 -> Insert the number 0 at the beginning of list1.
+7 -> Remove the last element from list1.
+8 -> Print list1.
+9 -> Replace the second element in list1 with the string "hello".
+10 -> Print the first 4 elements of list1.
+11 -> Print the last 4 elements of list1.
+12 -> Sort list1 in ascending order (Note: this will cause an error due to mixed data types; this is intentional for learning purposes).
+13 -> Remove the string "hello" from list1.
+14 -> Sort list1 again in ascending order.
+15 -> Print list1.
+16 -> Reverse the elements in list1.
+17 -> Print list1.
+18 -> Slice list1 to only include the first 5 elements.
+19 -> Print the sliced list1.
+20 -> Add a new list [40, 45, 50] to the end of the sliced list1.
+
+List Question 2
+1 -> Create a new list colors with elements ["red", "blue", "green"].
+2 -> Append the color "yellow" to colors.
+3 -> Create another list more_colors with elements ["orange", "purple", "black"].
+4 -> Extend colors with more_colors.
+5 -> Print colors.
+6 -> Insert the color "white" at the second position in colors.
+7 -> Remove the color "green" from colors.
+8 -> Print colors.
+9 -> Replace the fifth element in colors with "gray".
+10 -> Print the first 5 elements of colors.
+11 -> Print the last 3 elements of colors.
+12 -> Sort colors in alphabetical order.
+13 -> Remove the color "blue" from colors.
+14 -> Sort colors in reverse alphabetical order.
+15 -> Print colors.
+16 -> Reverse the elements in colors.
+17 -> Print colors.
+18 -> Slice colors to include only elements from the third to the sixth position.
+19 -> Print the sliced colors.
+20 -> Add a new list ["silver", "gold"] to the end of the sliced colors.
+
+
+List Question 3
+1 -> Create a new list numbers with elements [100, 200, 300].
+2 -> Append the number 400 to numbers.
+3 -> Create another list additional_numbers with elements [500, 600, 700].
+4 -> Extend numbers with additional_numbers.
+5 -> Print numbers.
+6 -> Insert the number 50 at the beginning of numbers.
+7 -> Remove the number 300 from numbers.
+8 -> Print numbers.
+9 -> Replace the fourth element in numbers with 350.
+10 -> Print the first 4 elements of numbers.
+11 -> Print the last 4 elements of numbers.
+12 -> Sort numbers in ascending order.
+13 -> Remove the number 200 from numbers.
+14 -> Sort numbers in descending order.
+15 -> Print numbers.
+16 -> Reverse the elements in numbers.
+17 -> Print numbers.
+18 -> Slice numbers to only include the middle 3 elements.
+19 -> Print the sliced numbers.
+18 -> Concatenate a new list [800, 900, 1000] to the beginning of the sliced numbers.
+
+
+List Question 4
+1 -> Create a new list listA with elements [7, 14, 21].
+2 -> Append the number 28 to listA.
+3 -> Create another list listB with elements [35, 42, 49].
+4 -> Extend listA with listB.
+5 -> Print listA.
+6 -> Insert the number -1 at the beginning of listA.
+7 -> Remove the first element from listA.
+8 -> Print listA.
+9 -> Replace the third element in listA with the string "world".
+10 -> Print the first 3 elements of listA.
+11 -> Print the last 3 elements of listA.
+12 -> Try to sort listA in ascending order (this will cause an error due to mixed data types).
+13 -> Remove the string "world" from listA.
+14 -> Sort listA again in ascending order.
+15 -> Print listA.
+16 -> Reverse the elements in listA.
+17 -> Print listA.
+18 -> Slice listA to only include the last 4 elements.
+19 -> Print the sliced listA.
+20 -> Concatenate a new list [56, 63, 70] to the beginning of the sliced listA. ​
+
+
+List Question 5
+1 -> Create a new list fruits with elements ["apple", "banana", "cherry"].
+2 -> Append "orange" to fruits.
+3 -> Create another list berries with elements ["strawberry", "blueberry", "raspberry"].
+4 -> Extend fruits with berries.
+5 -> Print fruits.
+6 -> Insert "kiwi" at the third position in fruits.
+7 -> Remove "banana" from fruits.
+8 -> Print fruits.
+9 -> Replace the second element in fruits with "mango".
+10 -> Print the first 3 elements of fruits.
+11 -> Print the last 3 elements of fruits.
+12 -> Sort fruits in alphabetical order.
+13 -> Remove "apple" from fruits.
+14 -> Sort fruits in reverse alphabetical order.
+15 -> Print fruits.
+16 -> Reverse the order of elements in fruits.
+17 -> Print fruits.
+18 -> Slice fruits to include only elements from positions 2 to 5.
+19 -> Print the sliced fruits.
+20 -> Concatenate a new list ["grape", "melon"] to the end of the sliced fruits.
+
+
+List Question 6
+1 -> Create a new list sports with elements ["football", "basketball", "tennis"].
+2 -> Append "volleyball" to sports.
+3 -> Create another list water_sports with elements ["swimming", "diving", "surfing"].
+4 -> Extend sports with water_sports.
+5 -> Print sports.
+6 -> Insert "golf" at the second position in sports.
+7 -> Remove "tennis" from sports.
+8 -> Print sports.
+9 -> Replace the third element in sports with "badminton".
+10 -> Print the first 3 elements of sports.
+11 -> Print the last 3 elements of sports.
+12 -> Arrange sports in alphabetical order.
+13 -> Remove "football" from sports.
+14 -> Arrange sports in reverse alphabetical order.
+15 -> Print sports.
+16 -> Reverse the order of elements in sports.
+17 -> Print sports.
+18 -> Slice sports to only include elements from the third to the sixth position.
+19 -> Print the sliced sports.
+20 -> Add a new list ["skating", "skiing"] to the beginning of the sliced sports.
+
+
+List Question 7
+1 -> Create a new list vehicles with elements ["car", "bike", "truck"].
+2 -> Append "bus" to vehicles.
+3 -> Create another list water_vehicles with elements ["boat", "ship", "submarine"].
+4 -> Extend vehicles with water_vehicles.
+5 -> Print vehicles.
+6 -> Insert "scooter" at the beginning of vehicles.
+7 -> Remove "truck" from vehicles.
+8 -> Print vehicles.
+9 -> Replace the fourth element in vehicles with "train".
+10 -> Print the first 4 elements of vehicles.
+11 -> Print the last 3 elements of vehicles.
+12 -> Sort vehicles in ascending order.
+13 -> Remove "bike" from vehicles.
+14 -> Sort vehicles in descending order.
+15 -> Print vehicles.
+16 -> Reverse the elements in vehicles.
+17 -> Print vehicles.
+18 -> Slice vehicles to include only the first 5 elements.
+19 -> Print the sliced vehicles.
+20 -> Concatenate a new list ["helicopter", "airplane"] to the end of the sliced vehicles.
+
+
+List Question 8
+1 -> Create a new list planets with elements ["Mercury", "Venus", "Earth"].
+2 -> Append "Mars" to planets.
+3 -> Create another list gas_giants with elements ["Jupiter", "Saturn", "Uranus"].
+4 -> Extend planets with gas_giants.
+5 -> Print planets.
+6 -> Insert "Pluto" at the end of planets.
+7 -> Remove "Earth" from planets.
+8 -> Print planets.
+9 -> Replace the second element in planets with "Neptune".
+10 -> Print the first 3 elements of planets.
+11 -> Print the last 3 elements of planets.
+12 -> Sort planets in alphabetical order.
+13 -> Remove "Mars" from planets.
+14 -> Sort planets in reverse alphabetical order.
+15 -> Print planets.
+16 -> Reverse the elements in planets.
+17 -> Print planets.
+18 -> Slice planets to only include elements from positions 2 to 5.
+19 -> Print the sliced planets.
+20 -> Concatenate a new list ["Ceres", "Eris"] to the beginning of the sliced planets.
+
+List Question 9
+1 -> Create a new list instruments with elements ["guitar", "piano", "violin"].
+2 -> Append "drums" to instruments.
+3 -> Create another list wind_instruments with elements ["flute", "trumpet", "saxophone"].
+4 -> Extend instruments with wind_instruments.
+5 -> Print instruments.
+6 -> Insert "cello" at the third position in instruments.
+7 -> Remove "violin" from instruments.
+8 -> Print instruments.
+9 -> Replace the fourth element in instruments with "harp".
+10 -> Print the first 4 elements of instruments.
+11 -> Print the last 3 elements of instruments.
+12 -> Sort instruments in alphabetical order.
+13 -> Remove "piano" from instruments.
+14 -> Sort instruments in reverse alphabetical order.
+15 -> Print instruments.
+16 -> Reverse the elements in instruments.
+17 -> Print instruments.
+18 -> Slice instruments to include only elements from positions 1 to 4.
+19 -> Print the sliced instruments.
+20 -> Add a new list ["clarinet", "oboe"] to the end of the sliced instruments.
+
+List Question 10
+1 -> Create a new list languages with elements ["English", "Spanish", "French"].
+2 -> Append "German" to languages.
+3 -> Create another list asian_languages with elements ["Chinese", "Japanese", "Korean"].
+4 -> Extend languages with asian_languages.
+5 -> Print languages.
+6 -> Insert "Italian" at the second position in languages.
+7 -> Remove "French" from languages.
+8 -> Print languages.
+9 -> Replace the fifth element in languages with "Russian".
+10 -> Print the first 5 elements of languages.
+11 -> Print the last 3 elements of languages.
+12 -> Sort languages in alphabetical order.
+13 -> Remove "English" from languages.
+14 -> Sort languages in reverse alphabetical order.
+15 -> Print languages.
+16 -> Reverse the elements in languages.
+17 -> Print languages.
+18 -> Slice languages to only include elements from the third to the sixth position.
+19 -> Print the sliced languages.
+20 -> Concatenate a new list ["Arabic", "Hindi"] to the beginning of the sliced languages.
